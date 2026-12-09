@@ -5,8 +5,6 @@
 # This source code and the accompanying materials are made available under     #
 # the terms of the Apache License 2.0 which accompanies this distribution.     #
 # ============================================================================ #
-target_sources(cudaq-rest-qpu PRIVATE HorizonServerHelper.cpp)
-
 add_library(cudaq-serverhelper-horizon SHARED HorizonServerHelper.cpp )
 target_link_libraries(cudaq-serverhelper-horizon
   PUBLIC 

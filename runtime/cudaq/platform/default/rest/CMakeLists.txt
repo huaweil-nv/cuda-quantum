@@ -29,7 +29,6 @@ target_link_libraries(cudaq-rest-qpu
     cudaq
     cudaq-platform-default
     nvqir
-    ZLIB::ZLIB
     cudaqMLIR)
 
 install(TARGETS cudaq-rest-qpu DESTINATION lib COMPONENT Runtime)

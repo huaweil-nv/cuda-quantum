@@ -6,8 +6,6 @@
 # the terms of the Apache License 2.0 which accompanies this distribution.     #
 # ============================================================================ #
 
-target_sources(cudaq-rest-qpu PRIVATE OQCServerHelp.cpp)
-
 add_library(cudaq-serverhelper-oqc SHARED OQCServerHelp.cpp )
 target_link_libraries(cudaq-serverhelper-oqc
   PUBLIC 

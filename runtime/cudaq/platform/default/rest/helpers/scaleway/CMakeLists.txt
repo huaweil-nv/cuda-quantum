@@ -17,12 +17,6 @@ set(SCALEWAY_SOURCES
   ScalewayServerHelper.cpp
 )
 
-target_sources(cudaq-rest-qpu
-              PRIVATE
-              ${SCALEWAY_SOURCES}
-)
-
-
 add_library(cudaq-serverhelper-scaleway
             SHARED
             ${SCALEWAY_SOURCES}

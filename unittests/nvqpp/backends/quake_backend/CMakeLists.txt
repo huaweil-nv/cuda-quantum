@@ -5,8 +5,6 @@
 # This source code and the accompanying materials are made available under     #
 # the terms of the Apache License 2.0 which accompanies this distribution.     #
 # ============================================================================ #
-target_sources(cudaq-rest-qpu PRIVATE FakeQuakeServerHelper.cpp) 
-
 add_library(cudaq-serverhelper-quake_fake SHARED FakeQuakeServerHelper.cpp)
 target_link_libraries(cudaq-serverhelper-quake_fake PUBLIC cudaq-common fmt::fmt-header-only)
 set_target_properties(cudaq-serverhelper-quake_fake PROPERTIES LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/lib")
